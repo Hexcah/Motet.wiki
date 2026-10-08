@@ -43,6 +43,9 @@ While keeping Totemic's iconic ceremonies, music, and bosses untouched, **Motet*
 | Shulker | Absorption |
 
 - Better textures
+- Patchouli's book
+- Advancements
+- Rework medicine Bag
 - More features <3
 
 </details>
