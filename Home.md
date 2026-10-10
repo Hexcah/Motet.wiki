@@ -23,6 +23,7 @@ While keeping Totemic's iconic ceremonies, music, and bosses untouched, **Motet*
 | Cow | Saturation |
 | Enderman | Night Vision |
 | Ghast | Flight |
+| Glow Squid | Glowing |
 | Horse | Speed |
 | Ocelot | Prevents Creeper explosions |
 | Pig | Luck |
@@ -31,21 +32,19 @@ While keeping Totemic's iconic ceremonies, music, and bosses untouched, **Motet*
 | Squid | Water Breathing |
 | Turtle | Resistance & Slowness |
 | Wolf | Strength |
+| Warden | Blindness|
 
 ### Coming Soon ?
 
 | Totem | Effect |
 |-------|--------|
-| Warden | Darkness |
 | Axolotl | Regeneration |
-| Glow Squid | Glowing |
 | Dolphin | Dolphin's Grace |
 | Shulker | Absorption |
 
 - Better textures
-- Patchouli's book
-- Advancements
-- Rework medicine Bag
+- Totem-based advancement
+- Medicine Bag upgrade
 - More features <3
 
 </details>
