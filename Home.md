@@ -55,4 +55,4 @@ While keeping Totemic's iconic ceremonies, music, and bosses untouched, **Motet*
 - [NeoForge](https://github.com/neoforged/NeoForge) > 21.1.233
 - [Totemic](https://github.com/TeamTotemic/Totemic) > 0.12.19
 - [JEI](https://github.com/mezz/JustEnoughItems) > 19.21.0.247 (optional)
-- [Patchouli](https://github.com/VazkiiMods/Patchouli)1.21.1-93 (optional)
+- [Patchouli](https://github.com/VazkiiMods/Patchouli) = 1.21.1-93 (optional)
